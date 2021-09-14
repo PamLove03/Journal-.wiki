@@ -3,6 +3,7 @@ Converting Binary to Hexadecimal is also quite complicated. The example given in
 Computer word is a “unit of data wit ha defined bit length that a CPU can process in one go.” Due to the advancement of technology, most things have stopped using 32 bit word size in favor of 64 bit size. The first 4 numbers in the string are the most important where as the last 4 are the least important. Computers can use both positive and negative numbers. This means that evey number between 0 and 2^32-1 can be represented a 32 bit pattern. Computers use something called the twos complement to represent negative numbers. The most important part will have a negative meaning, this also means that they will all have a 1 as the most significant part known as the sign bit. We can figure out if the number is negative or positive based on if the first number is 1 or 0, 1 being negative and 0 being positive. 
 In order to convert an unsigned number with an unknow amount of bits compared to a number with more unknown bits, you need to add 0s to the left. We can also use sign extension. A shortcut to remove the twos complement you can change every 0 to a 1 and every 1 to a 0 then add 1 to the results. 
  
+
 Work cited 
 Athapathu, Rukshani. “Signed and Unsigned Numbers - Coder’s Corner.” Medium, 18 May 2018, medium.com/coderscorner/signed-and-unsigned-numbers-c8cdc54bff87.
 
