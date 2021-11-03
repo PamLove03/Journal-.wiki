@@ -1,4 +1,4 @@
-Journal entry 
+
 Networking overview 
 A network is two or more devices that have the capability to communicate with one another and share resources. The network allows the computer users to share files, communicate via email, browse the internet, share a printer, modem, or scanner, and access applications and files. Most networks can be divided into categories based on the network size and type. 
 Network topologies 
