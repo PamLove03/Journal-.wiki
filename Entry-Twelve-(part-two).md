@@ -1,0 +1,4 @@
+Internet Security 
+No system should connect to the internet without an antivirus and antimalware program installed. These serve as your first lines of defense. No matter what, if you are using the internet, you need to have both of these things installed in order to protect yourself and your device. 
+Malware symptoms can include the device running slow, crashing, locking, applications behaving abnormally or not at all, missing files, file attributes changed, constant storage device activity, constant network activity, and many other things. 
+A digital certification will most likely contain a public key, sender information, and the length of time the certificate is valid. If you want to get away from a non-trusted website, you can simply close the browser. Computers connect to the internet behind a firewall. You will still need antivirus software to go with the firewall. The firewall just stops hackers from accessing the computer.
